@@ -1,0 +1,19 @@
+#control structure
+
+# !. conditional statement 
+# 2. loops
+
+#conditional statements
+
+#!/bin/bash
+
+echo "Enter age:"
+read age    
+
+if [ $age -ge 18 ]
+then
+    echo "You are eligible to vote."
+else
+    echo "You are not eligible to vote."
+fi
+
